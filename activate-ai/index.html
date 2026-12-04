@@ -495,6 +495,7 @@ body.is-room .live .live-room { display: block; }
 .ex2-out span { font: 600 28px/1.3 var(--head-font); color: #fff; }
 .ex2-foot { position: absolute; left: var(--pad-x); right: var(--pad-x); bottom: 36px; display: flex; justify-content: space-between; gap: 40px; font: 500 20px/1.35 var(--body-font); color: rgba(255,255,255,.62); }
 .ex2-foot b { font-family: var(--head-font); font-weight: 600; color: rgba(255,255,255,.85); }
+.ex2-foot .ex2-link { color: var(--mint); text-decoration: underline; text-underline-offset: 3px; }
 
 /* TWO JOURNEYS (proposed new slide after pick-example), light paper tone with the act band */
 .tj .content-zone { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-content: start; }
@@ -550,9 +551,9 @@ body.is-room .live .live-room { display: block; }
   </div>
 </section>
 
-<section class="slide live" data-id="ai-dna-start" data-type="content" data-tone="paper" data-title="AI DNA poll - start">
-  <div class="live-frame live-part" data-live="vote?r=start"><iframe title="AI DNA poll - start"></iframe><p class="live-off">The live poll is not reachable right now. Use your worksheet instead.</p></div>
-  <div class="live-frame live-room" data-live="screen?r=start"><iframe title="AI DNA poll - start: results"></iframe><p class="live-off">The live results are not reachable right now.</p></div>
+<section class="slide live" data-id="ai-dna-start" data-type="content" data-tone="paper" data-title="Arrive">
+  <div class="live-frame live-part" data-live="vote?r=start"><iframe title="Arrive"></iframe><p class="live-off">The page is not reachable right now. Use your worksheet instead.</p></div>
+  <div class="live-frame live-room" data-live="screen?r=start"><iframe title="Arrive: the room"></iframe><p class="live-off">The room view is not reachable right now.</p></div>
 </section>
 
 <!-- =========================================================== START -->
@@ -680,7 +681,7 @@ body.is-room .live .live-room { display: block; }
 </section>
 
 <section class="slide live" data-id="pick-example" data-type="content" data-tone="paper" data-title="Pick your example">
-  <div class="live-frame live-part" data-live="pick"><iframe title="Pick your example"></iframe><p class="live-off">The live poll is not reachable right now. Use your worksheet instead.</p></div>
+  <div class="live-frame live-part" data-live="pick"><iframe title="Pick your example"></iframe><p class="live-off">The page is not reachable right now. Use your worksheet instead.</p></div>
   <div class="live-frame live-room" data-live="wall"><iframe title="Pick your example: results"></iframe><p class="live-off">The live results are not reachable right now.</p></div>
 </section>
 
@@ -938,11 +939,11 @@ body.is-room .live .live-room { display: block; }
   <div class="ex2-steps with-break">
     <div><i>1</i><b>Brief it</b><p>Talk it through by voice, or let Copilot interview you.</p></div>
     <div><i>2</i><b>Start the research</b><p>Paste your improved brief into Researcher. Choose a short report.</p></div>
-    <div class="ex2-break"><em>Break</em><strong>10 min</strong><small>Research runs. Back at __:__</small></div>
+    <div class="ex2-break"><em>Break</em><strong>10 min</strong><small>Research runs. Back in 10 minutes</small></div>
     <div><i>3</i><b>Check one finding</b><p>Pick the most interesting one. Open its source. Does it really say that?</p></div>
   </div>
   <div class="ex2-out"><em>You leave with</em><span>A clear challenge and first findings you have checked.</span></div>
-  <div class="ex2-foot"><span><b>Faster?</b> Ask for the riskiest assumptions, ranked.</span><span><b>Not finished?</b> Ask the same in a normal chat and check one link.</span></div>
+  <div class="ex2-foot"><span><b>Faster?</b> Ask for the riskiest assumptions, ranked.</span><span><b>Not finished?</b> Ask the same in a normal chat and check one link.</span><span style="white-space:nowrap"><b>Prompts:</b> <a class="ex2-link" href="prompts/#ex-1" target="_blank" rel="noopener">Exercise 1</a></span></div>
 </section>
 
 <section class="slide" data-id="climb-1" data-type="content" data-tone="paper" data-title="Recap 1">
@@ -1146,7 +1147,7 @@ body.is-room .live .live-room { display: block; }
     <div><i>3</i><b>Check it</b><p>Does it meet your goal? Is every claim backed by your research?</p></div>
   </div>
   <div class="ex2-out"><em>You leave with</em><span>A useful first draft.</span></div>
-  <div class="ex2-foot"><span><b>Faster?</b> Run a second round of feedback, or put it in the EHL template.</span><span><b>Prompts:</b> follow-along page, Exercise 2</span></div>
+  <div class="ex2-foot"><span><b>Faster?</b> Run a second round of feedback, or put it in the EHL template.</span><span><b>Prompts:</b> <a class="ex2-link" href="prompts/#ex-2" target="_blank" rel="noopener">follow-along page, Exercise 2</a></span></div>
 </section>
 
 <section class="slide" data-id="climb-2" data-type="content" data-tone="paper" data-title="Recap 2">
@@ -1387,7 +1388,7 @@ body.is-room .live .live-room { display: block; }
       <div class="card" data-anim="rise" style="--d:.55s">Specialist perspectives<small><span style="display:block;margin-top:8px"><b>UX designer</b>: is the programme page easy to use?</span><span style="display:block;margin-top:8px"><b>SEO specialist</b>: will people find it?</span><span style="display:block;margin-top:8px"><b>Learning designer</b>: will participants reach the learning outcomes?</span></small></div>
       <div class="card" data-anim="rise" style="--d:.7s">Customer perspectives<small><span style="display:block;margin-top:8px"><b>Hotel GM</b>: what would stop me signing up?</span><span style="display:block;margin-top:8px"><b>L&amp;D buyer</b>: what proves the ROI?</span><span style="display:block;margin-top:8px"><b>Alumni</b>: what made it worth it?</span></small></div>
     </div>
-    <p class="check-line" data-anim="fade" style="--d:.9s;margin:0">Choose one perspective that could help you challenge a piece of work this week.</p>
+    <p class="check-line" data-anim="fade" style="--d:.9s;margin:0">Choose two perspectives to challenge your draft in the next exercise.</p>
   </div>
 </section>
 
@@ -1402,7 +1403,7 @@ body.is-room .live .live-room { display: block; }
     <div><i>3</i><b>Pick one improvement</b><p>Note it, and note what only a real person can confirm.</p></div>
   </div>
   <div class="ex2-out"><em>You leave with</em><span>One improvement you had not thought of.</span></div>
-  <div class="ex2-foot"><span><b>Faster?</b> Run the workslop check on your draft.</span><span><b>Prompts:</b> follow-along page, Exercise 3</span></div>
+  <div class="ex2-foot"><span><b>Faster?</b> Run the workslop check on your draft.</span><span><b>Prompts:</b> <a class="ex2-link" href="prompts/#ex-3" target="_blank" rel="noopener">follow-along page, Exercise 3</a></span></div>
 </section>
 
 <section class="slide" data-id="climb-3" data-type="content" data-tone="paper" data-title="Recap 3">
@@ -1561,7 +1562,7 @@ body.is-room .live .live-room { display: block; }
     <div><i>3</i><b>Test them</b><p>Open a new chat and ask about your example. Did it follow them?</p></div>
   </div>
   <div class="ex2-out"><em>You leave with</em><span>Personal instructions that improve every future chat.</span></div>
-  <div class="ex2-foot"><span><b>Faster?</b> Tell it something wrong. Does it push back?</span><span><b>Prompts and clicks:</b> follow-along page, Exercise 4</span></div>
+  <div class="ex2-foot"><span><b>Faster?</b> Tell it something wrong. Does it push back?</span><span><b>Prompts and clicks:</b> <a class="ex2-link" href="prompts/#ex-4" target="_blank" rel="noopener">follow-along page, Exercise 4</a></span></div>
 </section>
 
 <section class="slide" data-id="climb-4" data-type="content" data-tone="paper" data-title="Recap 4">
@@ -1704,10 +1705,6 @@ body.is-room .live .live-room { display: block; }
   </div>
 </section>
 
-<section class="slide live" data-id="ai-dna-end" data-type="content" data-tone="paper" data-title="AI DNA poll - end">
-  <div class="live-frame live-part" data-live="vote?r=end"><iframe title="AI DNA poll - end"></iframe><p class="live-off">The live poll is not reachable right now. Use your worksheet instead.</p></div>
-  <div class="live-frame live-room" data-live="screen?r=both"><iframe title="AI DNA poll - end: results"></iframe><p class="live-off">The live results are not reachable right now.</p></div>
-</section>
 
 <section class="slide" data-id="stay" data-type="stay" data-tone="paper" data-title="Stay in touch">
   <div class="stay-inner">
@@ -1774,9 +1771,9 @@ body.is-room .live .live-room { display: block; }
     const off = f.querySelector('.live-off');
     off.insertAdjacentHTML('beforeend', '<button type="button" class="live-btn">Try again</button>');
     off.querySelector('button').addEventListener('click', () => open(f));
-    f.insertAdjacentHTML('beforeend', '<div class="live-load">Loading the live poll...</div>');
+    f.insertAdjacentHTML('beforeend', '<div class="live-load">Loading...</div>');
     if (!f.classList.contains('live-room')) {
-      f.insertAdjacentHTML('beforeend', '<div class="live-phone"><a class="live-btn" target="_blank" rel="noopener">Open the poll</a><span>It opens in a new tab.</span></div>');
+      f.insertAdjacentHTML('beforeend', '<div class="live-phone"><a class="live-btn" target="_blank" rel="noopener">Open the page</a><span>It opens in a new tab.</span></div>');
       f.querySelector('.live-phone a').href = src(f.dataset.live, false);
     }
   });
