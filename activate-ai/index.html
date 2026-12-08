@@ -515,8 +515,8 @@ body.is-room .live .live-room { display: block; }
 [data-id="ex-1"] .ex2-steps p + p { margin-top: 10px; }
 [data-id="ex-1"] .ex2-steps .ex2-checks { margin-top: 10px; }
 [data-id="ex-1"] .ex2-steps p, [data-id="ex-1"] .ex2-steps li { text-wrap: pretty; }
-[data-id="ex-1"] .ex2-out { grid-template-columns: auto 1fr auto; bottom: 44px; }
-[data-id="ex-1"] .ex2-out .ex2-link.is-btn { display: inline-block; padding: 10px 22px; border-radius: 999px; background: var(--mint); color: var(--dark); font: 700 22px/1 var(--head-font); text-decoration: none; white-space: nowrap; }
+[data-id="ex-1"] .ex2-out, [data-id="ex-2"] .ex2-out { grid-template-columns: auto 1fr auto; bottom: 44px; }
+[data-id="ex-1"] .ex2-out .ex2-link.is-btn, [data-id="ex-2"] .ex2-out .ex2-link.is-btn { display: inline-block; padding: 10px 22px; border-radius: 999px; background: var(--mint); color: var(--dark); font: 700 22px/1 var(--head-font); text-decoration: none; white-space: nowrap; }
 
 /* TWO JOURNEYS (proposed new slide after pick-example), light paper tone with the act band */
 .tj .content-zone { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-content: start; }
@@ -1162,15 +1162,14 @@ body.is-room .live .live-room { display: block; }
 <section class="slide ex2" data-id="ex-2" data-type="content" data-tone="dark" data-title="Exercise 2">
   <div class="ex2-top"><span class="ex2-eyebrow">Your turn - Exercise 2 of 4</span>
     <span class="ex2-track"><span class="done">Explore</span><span class="now">Create</span><span>Challenge</span><span>Integrate</span></span></div>
-  <div class="ex2-head"><h2>Turn your insights into something useful</h2><p>Use your research to make a first draft you would really use at work.</p></div>
-  <div class="ex2-time"><b>12 min</b><small>one output is enough</small></div>
+  <div class="ex2-head"><h2>Turn your research into a proposal</h2><p>Create a presentation that communicates your findings and recommendations.</p></div>
+  <div class="ex2-time"><b>12 min</b></div>
   <div class="ex2-steps">
-    <div><i>1</i><b>Choose your output</b><p>The one that fits your work:</p><div class="chips"><span>Word or Pages</span><span>Excel</span><span>PowerPoint</span></div></div>
-    <div><i>2</i><b>Draft it, then improve it</b><p>Ask for a first draft from your research. Then ask what is weak, and fix it.</p></div>
-    <div><i>3</i><b>Check it</b><p>Does it meet your goal? Is every claim backed by your research?</p></div>
+    <div><i>1</i><b>Develop your proposal</b><p>Return to Copilot Chat. Use your research to develop a proposal for your chosen audience.</p><p>Define what you want to recommend and why.</p></div>
+    <div><i>2</i><b>Create your presentation</b><p>Open the EHL PowerPoint template.</p><p>Use Copilot to turn your proposal into a presentation.</p></div>
+    <div><i>3</i><b>Refine your slides</b><p>Work with Copilot directly in PowerPoint.</p><p>Improve a slide, shorten the text or add a visual.</p></div>
   </div>
-  <div class="ex2-out"><em>You leave with</em><span>A useful first draft.</span></div>
-  <div class="ex2-foot"><span><b>Faster?</b> Run a second round of feedback, or put it in the EHL template.</span><span><b>Prompts:</b> <a class="ex2-link" href="prompts/#ex-2" target="_blank" rel="noopener">follow-along page, Exercise 2</a></span></div>
+  <div class="ex2-out"><em>Extra time?</em><span>Try another refine prompt on a second slide.</span><a class="ex2-link is-btn" href="prompts/#ex-2" target="_blank" rel="noopener">Prompts: Exercise 2</a></div>
 </section>
 
 <section class="slide" data-id="climb-2" data-type="content" data-tone="paper" data-title="Recap 2">
