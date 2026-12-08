@@ -515,8 +515,8 @@ body.is-room .live .live-room { display: block; }
 [data-id="ex-1"] .ex2-steps p + p { margin-top: 10px; }
 [data-id="ex-1"] .ex2-steps .ex2-checks { margin-top: 10px; }
 [data-id="ex-1"] .ex2-steps p, [data-id="ex-1"] .ex2-steps li { text-wrap: pretty; }
-[data-id="ex-1"] .ex2-out, [data-id="ex-2"] .ex2-out { grid-template-columns: auto 1fr auto; bottom: 44px; }
-[data-id="ex-1"] .ex2-out .ex2-link.is-btn, [data-id="ex-2"] .ex2-out .ex2-link.is-btn { display: inline-block; padding: 10px 22px; border-radius: 999px; background: var(--mint); color: var(--dark); font: 700 22px/1 var(--head-font); text-decoration: none; white-space: nowrap; }
+[data-id="ex-1"] .ex2-out, [data-id="ex-2"] .ex2-out, [data-id="ex-3"] .ex2-out { grid-template-columns: auto 1fr auto; bottom: 44px; }
+[data-id="ex-1"] .ex2-out .ex2-link.is-btn, [data-id="ex-2"] .ex2-out .ex2-link.is-btn, [data-id="ex-3"] .ex2-out .ex2-link.is-btn { display: inline-block; padding: 10px 22px; border-radius: 999px; background: var(--mint); color: var(--dark); font: 700 22px/1 var(--head-font); text-decoration: none; white-space: nowrap; }
 
 /* TWO JOURNEYS (proposed new slide after pick-example), light paper tone with the act band */
 .tj .content-zone { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-content: start; }
@@ -1417,15 +1417,14 @@ body.is-room .live .live-room { display: block; }
 <section class="slide ex2" data-id="ex-3" data-type="content" data-tone="dark" data-title="Exercise 3">
   <div class="ex2-top"><span class="ex2-eyebrow">Your turn - Exercise 3 of 4</span>
     <span class="ex2-track"><span class="done">Explore</span><span class="done">Create</span><span class="now">Challenge</span><span>Integrate</span></span></div>
-  <div class="ex2-head"><h2>What are you missing?</h2><p>Let two simulated perspectives look at your draft before real people do.</p></div>
-  <div class="ex2-time"><b>8 min</b><small>one chat is enough</small></div>
+  <div class="ex2-head"><h2>See your proposal through different eyes</h2><p>Test your proposal with two AI-simulated personas before presenting it to real people.</p></div>
+  <div class="ex2-time"><b>8 min</b></div>
   <div class="ex2-steps">
-    <div><i>1</i><b>Choose two perspectives</b><p>For example, the person who decides and the person who will use it.</p></div>
-    <div><i>2</i><b>Ask what is weak</b><p>Attach your draft. Ask for weaknesses, blind spots and missing perspectives.</p></div>
-    <div><i>3</i><b>Pick one improvement</b><p>Note it, and note what only a real person can confirm.</p></div>
+    <div><i>1</i><b>Create two personas</b><p>Choose an expert who could assess your proposal and a stakeholder whose perspective matters.</p><p>Give Copilot context about each.</p></div>
+    <div><i>2</i><b>Test your proposal</b><p>Attach your presentation. Ask each persona to assess it from their own perspective.</p><p>What concerns, objections or suggestions do they raise?</p></div>
+    <div><i>3</i><b>Compare their feedback</b><p>Where do they agree or disagree?</p><p>Decide what to improve and what you need to validate with real people.</p></div>
   </div>
-  <div class="ex2-out"><em>You leave with</em><span>One improvement you had not thought of.</span></div>
-  <div class="ex2-foot"><span><b>Faster?</b> Run the workslop check on your draft.</span><span><b>Prompts:</b> <a class="ex2-link" href="prompts/#ex-3" target="_blank" rel="noopener">follow-along page, Exercise 3</a></span></div>
+  <div class="ex2-out"><em>Extra time?</em><span>Revise your presentation based on the feedback.</span><a class="ex2-link is-btn" href="prompts/#ex-3" target="_blank" rel="noopener">Prompts: Exercise 3</a></div>
 </section>
 
 <section class="slide" data-id="climb-3" data-type="content" data-tone="paper" data-title="Recap 3">

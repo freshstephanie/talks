@@ -196,30 +196,54 @@ Use the existing presentation template and its layouts. Focus each slide on one 
   <!-- ===================================================== EXERCISE 3 -->
   <section class="ex" id="ex-3">
     <span class="ex-eyebrow">Exercise 3 of 4 - Challenge</span>
-    <h2>What are you missing?</h2>
-    <p class="ex-time">8 min</p>
+    <h2>See your proposal through different eyes</h2>
+    <p class="ex-time">8 min. Test your proposal with two AI-simulated personas before presenting it to real people. You leave with new perspectives and concrete improvements to your proposal.</p>
 
     <div class="step">
-      <h3><i>1</i>Choose two perspectives</h3>
-      <p>For example, the person who decides (your head of department, the dean, Finance) and the person who will use it (a student, a participant, a guest, a colleague). Ideas: the "Which perspectives would help your work?" slide.</p>
+      <h3><i>1</i>Create two personas</h3>
+      <p>Choose an expert who could assess your proposal and a stakeholder whose perspective matters. Give Copilot context about each.</p>
+      <ul>
+        <li><b>An expert:</b> someone with the expertise to assess the quality of your proposal.</li>
+        <li><b>A stakeholder:</b> someone affected by your proposal or whose support you need.</li>
+      </ul>
+      <div class="pblock">
+        <span class="plabel">Prompt 1 - Create your personas</span>
+        <p class="pwhere">Paste into a new Copilot Chat. Replace the text in brackets.</p>
+        <div class="prompt"><p>I want to challenge my proposal using two synthetic personas.
+My proposal is about [topic].
+Help me identify:
+- An expert with relevant professional knowledge who could assess the quality and feasibility of my proposal.
+- A stakeholder whose needs, expectations or concerns I should consider.
+Develop a profile for each persona, including their background, expertise, priorities, expectations and evaluation criteria.
+Ask me questions if you need more context.</p></div>
+      </div>
     </div>
 
     <div class="step">
-      <h3><i>2</i>Ask what is weak</h3>
-      <p>In a new chat, type <kbd>/</kbd> and attach your draft (or stay in your chat).</p>
-      <div class="prompt"><p>Review my draft from two perspectives: [perspective 1, and what they care about] and [perspective 2, and what they care about]. For each: what are the weaknesses and blind spots, and which perspective is missing? Quote the line for each point. Be direct.</p></div>
+      <h3><i>2</i>Test your proposal</h3>
+      <p>Attach your presentation. Ask each persona to assess it from their own perspective. What concerns, objections or suggestions do they raise?</p>
+      <div class="pblock">
+        <span class="plabel">Prompt 2 - Test your proposal</span>
+        <p class="pwhere">Paste into the same chat. First type <kbd>/</kbd> and pick your presentation from Exercise 2.</p>
+        <div class="prompt"><p>Review my attached presentation independently from the perspective of each persona.
+For each persona, identify:
+- What they find convincing.
+- What concerns them.
+- What questions or objections they would raise.
+- What would make the proposal stronger.
+Then compare their perspectives. Where do they agree and disagree?
+Distinguish simulated feedback from established facts and identify assumptions I should validate with real people.</p></div>
+      </div>
     </div>
 
     <div class="step">
-      <h3><i>3</i>Pick one improvement</h3>
-      <div class="prompt"><p>Of all these points, which one change would improve the draft most? Which points can only a real person confirm?</p></div>
-      <p>Note the improvement, and the name of one real person who could confirm the most important point. A persona is a first opinion, not evidence. Never use one for price or demand.</p>
+      <h3><i>3</i>Compare their feedback</h3>
+      <p>Where do they agree or disagree? Decide what to improve and what you need to validate with real people.</p>
     </div>
 
     <div class="extra">
-      <h3>Faster?</h3>
-      <p>Run the workslop check:</p>
-      <div class="prompt"><p>Check my draft: Can someone act on it? Can every fact be traced to a source? What is missing, or made to look better than it is?</p></div>
+      <h3>Extra time? Revise your presentation based on the feedback</h3>
+      <p>Open your presentation in PowerPoint and work with Copilot on the points you decided to improve.</p>
     </div>
   </section>
 
