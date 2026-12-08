@@ -503,6 +503,20 @@ body.is-room .live .live-room { display: block; }
 .ex2-foot { position: absolute; left: var(--pad-x); right: var(--pad-x); bottom: 36px; display: flex; justify-content: space-between; gap: 40px; font: 500 20px/1.35 var(--body-font); color: rgba(255,255,255,.62); }
 .ex2-foot b { font-family: var(--head-font); font-weight: 600; color: rgba(255,255,255,.85); }
 .ex2-foot .ex2-link { color: var(--mint); text-decoration: underline; text-underline-offset: 3px; }
+.ex2-steps .ex2-checks { margin: 12px 0 0; padding: 0; list-style: none; font: 500 24px/1.4 var(--body-font); color: rgba(255,255,255,.82); }
+.ex2-steps .ex2-checks li { position: relative; padding-left: 26px; }
+.ex2-steps .ex2-checks li::before { content: ''; position: absolute; left: 2px; top: .55em; width: 10px; height: 10px; border-radius: 50%; background: var(--mint); }
+.ex2-steps p + p { margin-top: 10px; }
+.ex2-foot .ex2-link.is-btn { display: inline-block; padding: 6px 16px; border-radius: 999px; background: var(--mint); color: var(--dark); font-family: var(--head-font); font-weight: 700; text-decoration: none; }
+/* Exercise 1 (her copy 08.12): no subtitle, so the steps start higher; Extra time sits in the bar */
+[data-id="ex-1"] .ex2-steps { top: 330px; }
+[data-id="ex-1"] .ex2-steps b { margin: 16px 0 8px; }
+[data-id="ex-1"] .ex2-steps p, [data-id="ex-1"] .ex2-steps .ex2-checks { font-size: 22px; line-height: 1.38; }
+[data-id="ex-1"] .ex2-steps p + p { margin-top: 10px; }
+[data-id="ex-1"] .ex2-steps .ex2-checks { margin-top: 10px; }
+[data-id="ex-1"] .ex2-steps p, [data-id="ex-1"] .ex2-steps li { text-wrap: pretty; }
+[data-id="ex-1"] .ex2-out { grid-template-columns: auto 1fr auto; bottom: 44px; }
+[data-id="ex-1"] .ex2-out .ex2-link.is-btn { display: inline-block; padding: 10px 22px; border-radius: 999px; background: var(--mint); color: var(--dark); font: 700 22px/1 var(--head-font); text-decoration: none; white-space: nowrap; }
 
 /* TWO JOURNEYS (proposed new slide after pick-example), light paper tone with the act band */
 .tj .content-zone { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-content: start; }
@@ -943,16 +957,16 @@ body.is-room .live .live-room { display: block; }
 <section class="slide ex2" data-id="ex-1" data-type="content" data-tone="dark" data-title="Exercise 1">
   <div class="ex2-top"><span class="ex2-eyebrow">Your turn - Exercise 1 of 4</span>
     <span class="ex2-track"><span class="now">Explore</span><span>Create</span><span>Challenge</span><span>Integrate</span></span></div>
-  <div class="ex2-head"><h2>Explore your own challenge</h2><p>Take the example you picked at the start and find out what is already known about it.</p></div>
+  <div class="ex2-head"><h2>Explore your own challenge</h2></div>
   <div class="ex2-time"><b>12 min</b><small>7 before the break, 5 after</small></div>
   <div class="ex2-steps with-break">
-    <div><i>1</i><b>Brief it</b><p>Talk it through by voice, or let Copilot interview you.</p></div>
-    <div><i>2</i><b>Start the research</b><p>Paste your improved brief into Researcher. Choose a short report.</p></div>
-    <div class="ex2-break"><em>Break</em><strong>10 min</strong><small>Research runs. Back in 10 minutes</small></div>
-    <div><i>3</i><b>Check one finding</b><p>Pick the most interesting one. Open its source. Does it really say that?</p></div>
+    <div><i>1</i><b>Let AI interview you</b><p>Describe your challenge in Copilot Chat. Let Copilot ask questions to understand your situation.</p></div>
+    <div><i>2</i><b>Discover what you don't know</b><p>Decide what you need to research: customers, competitors, industry practices or academic evidence.</p><p>Ask Copilot to write your research prompt. Paste it into Researcher and choose a short report.</p></div>
+    <div class="ex2-break"><em>Break</em><strong>10 min</strong><small>Let the research run.</small></div>
+    <div><i>3</i><b>Check your findings</b><p>Pick two interesting findings. Open the original sources.</p>
+      <ul class="ex2-checks"><li>Does the source exist?</li><li>Does it really say that?</li><li>Does it apply to your situation?</li><li>Is it still valid?</li></ul></div>
   </div>
-  <div class="ex2-out"><em>You leave with</em><span>A clear challenge and first findings you have checked.</span></div>
-  <div class="ex2-foot"><span><b>Faster?</b> Ask for the riskiest assumptions, ranked.</span><span><b>Not finished?</b> Ask the same in a normal chat and check one link.</span><span style="white-space:nowrap"><b>Prompts:</b> <a class="ex2-link" href="prompts/#ex-1" target="_blank" rel="noopener">Exercise 1</a></span></div>
+  <div class="ex2-out"><em>Extra time?</em><span>Cross-check a finding with another AI model.</span><a class="ex2-link is-btn" href="prompts/#ex-1" target="_blank" rel="noopener">Prompts: Exercise 1</a></div>
 </section>
 
 <section class="slide" data-id="climb-1" data-type="content" data-tone="paper" data-title="Recap 1">
