@@ -374,7 +374,7 @@
 .feedback-ask { margin: 0; font: 500 28px/1.3 var(--body-font); color: var(--ink); text-align: center; }
 [data-id="feedback"] .content-title { text-align: center; }
 /* FOLLOW ALONG: welcome screen, access details beside the real password page and its QR */
-.follow { display: grid; grid-template-columns: 1fr 300px; gap: 36px; align-items: center; }
+.follow { display: grid; grid-template-columns: 1fr 421px 300px; gap: 36px; align-items: center; }
 .follow-access { margin: 0; }
 .follow-access dt { font: 600 22px/1.2 var(--head-font); letter-spacing: .12em; text-transform: uppercase; color: var(--muted-c); }
 .follow-access dd { margin: 10px 0 48px; font-family: var(--head-font); font-weight: 700; color: var(--purple); white-space: nowrap; }
@@ -572,7 +572,9 @@ body.is-room .live .live-room { display: block; }
   <div class="content-zone follow">
     <dl class="follow-access" data-anim="rise" style="--d:.2s">
       <dt>URL</dt><dd class="follow-url">talks.freshstrategy.ai/activate-ai/</dd>
+      <dt>Password</dt><dd class="follow-pw">Supercharge2026</dd>
     </dl>
+    <img class="follow-shot" data-anim="fade" style="--d:.35s" src="assets/access-page.png" alt="The password page of the deck: enter the password, then Open the deck">
     <a class="follow-qr" data-anim="rise" style="--d:.5s" href="https://talks.freshstrategy.ai/activate-ai/" target="_blank" rel="noopener"><img src="assets/qr/qr-follow_ehl-copilot-pilot_2026-11-05.svg" alt="QR code: talks.freshstrategy.ai/activate-ai/"></a>
   </div>
 </section>
