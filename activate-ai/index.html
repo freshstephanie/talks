@@ -511,12 +511,21 @@ body.is-room .live .live-room { display: block; }
 /* Exercise 1 (her copy 08.12): no subtitle, so the steps start higher; Extra time sits in the bar */
 [data-id="ex-1"] .ex2-steps { top: 330px; }
 [data-id="ex-1"] .ex2-steps b { margin: 16px 0 8px; }
+/* EX-4 (08.12): her longer copy; same treatment as ex-1 (22px step text), subtitle on two lines, bar on one line */
+[data-id="ex-4"] .ex2-head p { max-width: 46ch; }
+[data-id="ex-4"] .ex2-steps { top: 412px; }
+[data-id="ex-4"] .ex2-steps b { margin: 16px 0 8px; }
+[data-id="ex-4"] .ex2-steps p { font-size: 22px; line-height: 1.38; text-wrap: pretty; }
+[data-id="ex-4"] .ex2-out { gap: 20px; padding-right: 22px; }
+[data-id="ex-4"] .ex2-out em { white-space: nowrap; }
+[data-id="ex-4"] .ex2-out span { white-space: nowrap; font-size: 26px; }
+[data-id="ex-4"] .ex2-out .ex2-link.is-btn { padding: 10px 18px; font-size: 20px; }
 [data-id="ex-1"] .ex2-steps p, [data-id="ex-1"] .ex2-steps .ex2-checks { font-size: 22px; line-height: 1.38; }
 [data-id="ex-1"] .ex2-steps p + p { margin-top: 10px; }
 [data-id="ex-1"] .ex2-steps .ex2-checks { margin-top: 10px; }
 [data-id="ex-1"] .ex2-steps p, [data-id="ex-1"] .ex2-steps li { text-wrap: pretty; }
-[data-id="ex-1"] .ex2-out, [data-id="ex-2"] .ex2-out, [data-id="ex-3"] .ex2-out { grid-template-columns: auto 1fr auto; bottom: 44px; }
-[data-id="ex-1"] .ex2-out .ex2-link.is-btn, [data-id="ex-2"] .ex2-out .ex2-link.is-btn, [data-id="ex-3"] .ex2-out .ex2-link.is-btn { display: inline-block; padding: 10px 22px; border-radius: 999px; background: var(--mint); color: var(--dark); font: 700 22px/1 var(--head-font); text-decoration: none; white-space: nowrap; }
+[data-id="ex-1"] .ex2-out, [data-id="ex-2"] .ex2-out, [data-id="ex-3"] .ex2-out, [data-id="ex-4"] .ex2-out { grid-template-columns: auto 1fr auto; bottom: 44px; }
+[data-id="ex-1"] .ex2-out .ex2-link.is-btn, [data-id="ex-2"] .ex2-out .ex2-link.is-btn, [data-id="ex-3"] .ex2-out .ex2-link.is-btn, [data-id="ex-4"] .ex2-out .ex2-link.is-btn { display: inline-block; padding: 10px 22px; border-radius: 999px; background: var(--mint); color: var(--dark); font: 700 22px/1 var(--head-font); text-decoration: none; white-space: nowrap; }
 
 /* TWO JOURNEYS (proposed new slide after pick-example), light paper tone with the act band */
 .tj .content-zone { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-content: start; }
@@ -1575,15 +1584,14 @@ body.is-room .live .live-room { display: block; }
 <section class="slide ex2" data-id="ex-4" data-type="content" data-tone="dark" data-title="Exercise 4">
   <div class="ex2-top"><span class="ex2-eyebrow">Your turn - Exercise 4 of 4</span>
     <span class="ex2-track"><span class="done">Explore</span><span class="done">Create</span><span class="done">Challenge</span><span class="now">Integrate</span></span></div>
-  <div class="ex2-head"><h2>Teach Copilot how to work with you</h2><p>Write your instructions once, so every new chat starts from how you work.</p></div>
-  <div class="ex2-time"><b>8 min</b><small>saved once, used in every chat</small></div>
+  <div class="ex2-head"><h2>Teach Copilot how to work with you</h2><p>Personalise Copilot so you don't have to explain the same things in every conversation.</p></div>
+  <div class="ex2-time"><b>8 min</b></div>
   <div class="ex2-steps">
-    <div><i>1</i><b>Draft them with Copilot</b><p>Let it interview you on four points:</p><div class="chips"><span>Context</span><span>Preferences</span><span>Expectations</span><span>Rules</span></div></div>
-    <div><i>2</i><b>Save them</b><p>Paste them into your Copilot settings.</p></div>
-    <div><i>3</i><b>Test them</b><p>Open a new chat and ask about your example. Did it follow them?</p></div>
+    <div><i>1</i><b>Create your custom instructions</b><p>Let Copilot interview you or analyse examples of your existing work to identify your:</p><div class="chips"><span>Context</span><span>Preferences</span><span>Expectations</span><span>Rules</span></div></div>
+    <div><i>2</i><b>Review and save</b><p>Check that the instructions reflect how you want to work. Save them in your Copilot personalisation settings.</p></div>
+    <div><i>3</i><b>Test the difference</b><p>Open a new chat and repeat a typical request. Does Copilot follow your instructions? Adjust them if necessary.</p></div>
   </div>
-  <div class="ex2-out"><em>You leave with</em><span>Personal instructions that improve every future chat.</span></div>
-  <div class="ex2-foot"><span><b>Faster?</b> Tell it something wrong. Does it push back?</span><span><b>Prompts and clicks:</b> <a class="ex2-link" href="prompts/#ex-4" target="_blank" rel="noopener">follow-along page, Exercise 4</a></span></div>
+  <div class="ex2-out"><em>You leave with</em><span>Your own custom instructions, saved and tested.</span><a class="ex2-link is-btn" href="prompts/#ex-4" target="_blank" rel="noopener">Prompts and setup instructions: Exercise 4</a></div>
 </section>
 
 <section class="slide" data-id="climb-4" data-type="content" data-tone="paper" data-title="Recap 4">
