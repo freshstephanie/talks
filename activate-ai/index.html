@@ -153,11 +153,17 @@
 .steps13 .card small { margin-top: 6px; font-size: 20px; line-height: 1.25; color: var(--charcoal); }
 
 /* TOOLS (intro): the eight Copilot tools of the day, 4 x 2, app tag on top, one line each. */
-.tools8 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; align-content: start; }
-.tools8 .card { min-height: 0; padding: 24px 26px; font: 400 26px/1.33 var(--body-font); color: var(--ink); }
-.tools8 .tag { float: none; display: block; width: fit-content; margin: 0 0 18px; padding: 8px 16px; font-size: 22px; }
-.tools8 .card--optional { position: relative; background: transparent; box-shadow: inset 0 0 0 2px rgba(72, 74, 86, .25); color: var(--muted-c); }
-.tools8 .card--optional .opt { position: absolute; top: 28px; right: 26px; font: 600 16px/1 var(--head-font); letter-spacing: .1em; text-transform: uppercase; color: var(--muted-c); }
+.tools8 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; align-content: start; }
+.tools8 .card { min-height: 0; padding: 16px 22px; font: 400 23px/1.28 var(--body-font); color: var(--ink); }
+.tools8 .tag { float: none; display: block; width: fit-content; margin: 0 0 10px; padding: 6px 13px; font-size: 18px; }
+.five-dim-wrap { height: 100%; display: flex; align-items: center; justify-content: center; }
+.five-dim-wrap .five-dim { width: 100%; height: 100%; }
+.tools8-self { margin-top: 24px; padding-top: 16px; border-top: 2px dashed rgba(72, 74, 86, .3); }
+.tools8-self h3 { margin: 0 0 4px; font: 600 26px/1.2 var(--head-font); color: var(--ink); }
+.slide[data-id="process"] .content-zone { top: calc(var(--below-band) + 110px); }
+.tools8-self p.sub { margin: 0 0 12px; font: 400 22px/1.3 var(--body-font); color: var(--muted-c); }
+.tools8 .card--self { background: transparent; box-shadow: inset 0 0 0 2px rgba(72, 74, 86, .25); color: var(--muted-c); }
+.tools8 .tag[data-app="exercise"] { --app: var(--purple); --app-bg: rgba(47, 21, 65, .08); --app-ink: var(--purple); }
 
 /* FIVE FILES (slide 42): the project spread over five places, cards scattered on purpose. */
 .five-files { position: relative; height: 100%; }
@@ -394,7 +400,8 @@
 .own-map .own-use.s1 { --stage: #46286B; } .own-map .own-use.s2 { --stage: #5C3E96; } .own-map .own-use.s3 { --stage: #2F7A6B; } .own-map .own-use.s4 { --stage: #88DBBD; }
 .own-map .own-row--optional p:first-child { color: var(--muted-c); }
 .own-map .own-row--optional .tag { opacity: .6; }
-.own-map .opt { margin-left: 8px; font: 600 13px/1 var(--head-font); letter-spacing: .1em; text-transform: uppercase; color: var(--muted-c); vertical-align: 2px; }
+.own-map .own-row--optional p { white-space: nowrap; }
+.own-map .opt { margin-left: 6px; white-space: nowrap; font: 600 12px/1 var(--head-font); letter-spacing: .03em; text-transform: uppercase; color: var(--muted-c); vertical-align: 2px; }
 
 /* confidence ring (personas-trust) */
 .ring { width: 100%; height: 100%; }
@@ -588,12 +595,7 @@ body.is-room .live .live-room { display: block; }
   <header class="act-header" data-anim="fade"><b>Intro</b></header>
   <h2 class="content-title" data-anim="rise">What are the benefits of <span class="em-strong">using AI?</span></h2>
   <div class="content-zone">
-    <div class="cards-4 why-3">
-      <div class="card" data-anim="rise" style="--d:.3s">Productivity<ul><li>Save time on routine tasks.</li><li>Summarise long content.</li><li>Structure messy thoughts.</li></ul></div>
-      <div class="card" data-anim="rise" style="--d:.45s">Quality<ul><li>Catch mistakes.</li><li>Get feedback on blind spots.</li><li>Adapt content to the reader, in any language.</li></ul></div>
-      <div class="card" data-anim="rise" style="--d:.6s">Decision-making<ul><li>See options side by side.</li><li>Question the content.</li><li>Understand and learn faster.</li></ul></div>
-      <div class="card" data-anim="rise" style="--d:.75s">Bigger work<ul><li>Take on multi-step tasks.</li><li>Connect Word, Excel and PowerPoint.</li><li>Run recurring work for you.</li></ul></div>
-    </div>
+    <div class="five-dim-wrap" data-anim="fade" style="--d:.4s"><svg class="five-dim" viewBox="0 225 1600 600" role="img" aria-labelledby="fd-t" xmlns="http://www.w3.org/2000/svg"><title id="fd-t">The five dimensions of AI value: efficiency, effectiveness, growth, innovation and resilience around business value</title><g id="fd-ring"><circle cx="800" cy="572" r="185" fill="none" stroke="#A395B8" stroke-width="2"/></g><g id="fd-hub-business-value"><circle cx="800" cy="572" r="118" fill="#ECE8F3"/><text font-family="'Space Grotesk', 'Trebuchet MS', sans-serif" font-size="34" font-weight="700" fill="#2F1541" letter-spacing="1.5" text-anchor="middle"><tspan x="800.0" y="566.0">BUSINESS</tspan><tspan x="800.0" y="608.0">VALUE</tspan></text></g><g id="fd-dimension-efficiency"><line x1="800.0" y1="454.0" x2="800.0" y2="403.0" stroke="#2F1541" stroke-width="3" stroke-linecap="round"/><circle cx="800.0" cy="387.0" r="16" fill="#2F1541" stroke="#F2F0EE" stroke-width="4"/><text x="800.0" y="259.0" font-family="'Space Grotesk', 'Trebuchet MS', sans-serif" font-size="32" font-weight="700" fill="#2F1541" letter-spacing="1.5" text-anchor="middle">EFFICIENCY</text><text font-family="'Raleway', 'Gill Sans', sans-serif" font-size="28" font-weight="600" fill="#484A56" font-style="italic" text-anchor="middle"><tspan x="800.0" y="303.0">Can we deliver the same</tspan><tspan x="800.0" y="341.0">outcomes with fewer resources?</tspan></text></g><g id="fd-dimension-effectiveness"><line x1="912.2" y1="535.5" x2="960.7" y2="519.8" stroke="#46286B" stroke-width="3" stroke-linecap="round"/><circle cx="975.9" cy="514.8" r="16" fill="#46286B" stroke="#F2F0EE" stroke-width="4"/><text x="1021.9" y="485.4" font-family="'Space Grotesk', 'Trebuchet MS', sans-serif" font-size="32" font-weight="700" fill="#46286B" letter-spacing="1.5">EFFECTIVENESS</text><text font-family="'Raleway', 'Gill Sans', sans-serif" font-size="28" font-weight="600" fill="#484A56" font-style="italic"><tspan x="1021.9" y="529.4">Can we improve the quality of our</tspan><tspan x="1021.9" y="567.4">decisions, products or services?</tspan></text></g><g id="fd-dimension-growth"><line x1="869.4" y1="667.5" x2="899.3" y2="708.7" stroke="#5C3E96" stroke-width="3" stroke-linecap="round"/><circle cx="908.7" cy="721.7" r="16" fill="#5C3E96" stroke="#F2F0EE" stroke-width="4"/><text x="954.7" y="733.2" font-family="'Space Grotesk', 'Trebuchet MS', sans-serif" font-size="32" font-weight="700" fill="#5C3E96" letter-spacing="1.5">GROWTH</text><text font-family="'Raleway', 'Gill Sans', sans-serif" font-size="28" font-weight="600" fill="#484A56" font-style="italic"><tspan x="954.7" y="777.2">Can we reach new customers</tspan><tspan x="954.7" y="815.2">or unlock new revenue?</tspan></text></g><g id="fd-dimension-innovation"><line x1="730.6" y1="667.5" x2="700.7" y2="708.7" stroke="#2F7A6B" stroke-width="3" stroke-linecap="round"/><circle cx="691.3" cy="721.7" r="16" fill="#2F7A6B" stroke="#F2F0EE" stroke-width="4"/><text x="645.3" y="733.2" font-family="'Space Grotesk', 'Trebuchet MS', sans-serif" font-size="32" font-weight="700" fill="#2F7A6B" letter-spacing="1.5" text-anchor="end">INNOVATION</text><text font-family="'Raleway', 'Gill Sans', sans-serif" font-size="28" font-weight="600" fill="#484A56" font-style="italic" text-anchor="end"><tspan x="645.3" y="777.2">Can we develop and</tspan><tspan x="645.3" y="815.2">test new ideas faster?</tspan></text></g><g id="fd-dimension-resilience"><line x1="687.8" y1="535.5" x2="639.3" y2="519.8" stroke="#88DBBD" stroke-width="3" stroke-linecap="round"/><circle cx="624.1" cy="514.8" r="16" fill="#88DBBD" stroke="#F2F0EE" stroke-width="4"/><text x="578.1" y="485.4" font-family="'Space Grotesk', 'Trebuchet MS', sans-serif" font-size="32" font-weight="700" fill="#1F8A68" letter-spacing="1.5" text-anchor="end">RESILIENCE</text><text font-family="'Raleway', 'Gill Sans', sans-serif" font-size="28" font-weight="600" fill="#484A56" font-style="italic" text-anchor="end"><tspan x="578.1" y="529.4">Can we reduce dependencies</tspan><tspan x="578.1" y="567.4">and respond better to disruption?</tspan></text></g></svg></div>
   </div>
 </section>
 
@@ -626,8 +628,15 @@ body.is-room .live .live-room { display: block; }
       <div class="card"><span class="tag" data-app="excel">Excel</span>Build and check the numbers.</div>
       <div class="card"><span class="tag" data-app="powerpoint">PowerPoint</span>Turn your work into slides.</div>
       <div class="card"><span class="tag" data-app="notebook">Notebook</span>Keep a project's files and instructions together.</div>
-      <div class="card card--optional"><span class="tag" data-app="agent">Agent</span><span class="opt">Optional</span>A saved reviewer with instructions and files.</div>
-      <div class="card card--optional"><span class="tag" data-app="automations">Automations</span><span class="opt">Optional</span>Run a prompt on a schedule, for example every Monday.</div>
+    </div>
+    <div class="tools8-self" data-anim="fade" style="--d:.7s">
+      <h3>Try on your own after today</h3>
+      <div class="tools8">
+        <div class="card card--self"><span class="tag" data-app="agent">Agent</span>A saved reviewer with instructions and files.</div>
+        <div class="card card--self"><span class="tag" data-app="automations">Automations</span>Run a prompt on a schedule, for example every Monday.</div>
+        <div class="card card--self"><span class="tag" data-app="exercise">Exercise</span>Check an AI answer: find what is wrong before you use it.</div>
+        <div class="card card--self"><span class="tag" data-app="exercise">Exercise</span>Map one of your workflows: where could Copilot take a step?</div>
+      </div>
     </div>
   </div>
 </section>
@@ -1263,16 +1272,16 @@ body.is-room .live .live-room { display: block; }
   </div>
 </section>
 
-<section class="slide" data-id="optional-agents" data-type="statement" data-tone="paper" data-title="Optional: create and share agents">
-  <header class="act-header" data-anim="fade"><b>Optional</b></header>
+<section class="slide" data-id="optional-agents" data-type="statement" data-tone="paper" data-title="On your own: create and share agents">
+  <header class="act-header" data-anim="fade"><b>On your own</b></header>
   <div class="statement">
     <h2 class="statement-title" data-anim="rise">Create and <span class="em-strong">share agents.</span></h2>
-    <p class="t-body" data-anim="fade" style="--d:.5s">An advanced section. We cover it if time allows.</p>
+    <p class="t-body" data-anim="fade" style="--d:.5s">An advanced section. Try it on your own after today.</p>
   </div>
 </section>
 
 <section class="slide" data-id="dean-agent" data-type="photo-statement" data-split="wide" data-tone="paper" data-title="Make the dean an agent">
-  <header class="act-header" data-anim="fade"><b>Optional: create and share agents</b></header>
+  <header class="act-header" data-anim="fade"><b>On your own: create and share agents</b></header>
   <figure class="media side-media card-frame table-frame">
     <img src="assets/copilot-new-agent-dean.png" alt="Copilot Agents menu with Excel, Researcher, Word, PowerPoint, Analyst and New agent; the Build your own specialist agent screen with attached project files and instructions for a Dean of Executive Education who asks five questions, names the three weakest claims and checks every number against the files">
   </figure>
@@ -1283,7 +1292,7 @@ body.is-room .live .live-room { display: block; }
 </section>
 
 <section class="slide" data-id="agent-parts" data-type="content" data-tone="paper" data-title="What makes an agent work">
-  <header class="act-header" data-anim="fade"><b>Optional: create and share agents</b></header>
+  <header class="act-header" data-anim="fade"><b>On your own: create and share agents</b></header>
   <h2 class="content-title" data-anim="rise">What makes an agent <span class="em-strong">work.</span></h2>
   <div class="content-zone">
     <div class="agent-table" data-anim="rise" style="--d:.4s">
@@ -1312,7 +1321,7 @@ body.is-room .live .live-room { display: block; }
 </section>
 
 <section class="slide" data-id="agent-setup" data-type="content" data-tone="paper" data-title="Set it up properly">
-  <header class="act-header" data-anim="fade"><b>Optional: create and share agents</b></header>
+  <header class="act-header" data-anim="fade"><b>On your own: create and share agents</b></header>
   <h2 class="content-title" data-anim="rise">Set it up <span class="em-strong">properly.</span></h2>
   <div class="content-zone">
     <div class="agent-shot">
@@ -1343,7 +1352,7 @@ body.is-room .live .live-room { display: block; }
 </section>
 
 <section class="slide" data-id="agent-share" data-type="content" data-tone="paper" data-title="Share it with the team">
-  <header class="act-header" data-anim="fade"><b>Optional: create and share agents</b></header>
+  <header class="act-header" data-anim="fade"><b>On your own: create and share agents</b></header>
   <h2 class="content-title" data-anim="rise">Share it with the <span class="em-strong">team.</span></h2>
   <div class="content-zone">
     <div class="agent-setup">
@@ -1361,7 +1370,7 @@ body.is-room .live .live-room { display: block; }
 </section>
 
 <section class="slide" data-id="dean-verdict" data-type="content" data-tone="paper" data-title="Call the dean into the chat">
-  <header class="act-header" data-anim="fade"><b>Optional: create and share agents</b></header>
+  <header class="act-header" data-anim="fade"><b>On your own: create and share agents</b></header>
   <h2 class="content-title" data-anim="rise">Call the dean into the <span class="em-strong">chat.</span></h2>
   <div class="content-zone" style="display:flex;flex-direction:column;gap:20px;top:calc(var(--below-band, 88px) + 124px);bottom:48px">
     <p class="t-body" data-anim="fade" style="--d:.3s;margin:0">Type @ and pick the agent. It reads the chat so far and answers in its role.</p>
@@ -1532,7 +1541,7 @@ body.is-room .live .live-room { display: block; }
 <!-- =========================================================== AGENTS: step 13 -->
 
 <section class="slide" data-id="schedule" data-type="content" data-tone="paper" data-title="Set it once. Run it every Monday.">
-  <header class="act-header" data-anim="fade"><b><span class="act-num">8</span>Bring Copilot into your everyday workflows</b><span class="act-opt">Optional</span></header>
+  <header class="act-header" data-anim="fade"><b><span class="act-num">8</span>Bring Copilot into your everyday workflows</b><span class="act-opt">On your own</span></header>
   <h2 class="content-title" data-anim="rise">Set it once. Run it <span class="em-strong">every Monday.</span></h2>
   <div class="content-zone sched">
     <div class="sched-step" data-anim="rise" style="--d:.3s">
@@ -1632,7 +1641,7 @@ body.is-room .live .live-room { display: block; }
           <div class="own-stage-name s3" data-anim="rise" style="--d:0.70s">Challenge</div>
           <div>
             <div class="hyp-row" data-anim="rise" style="--d:0.70s"><p><span class="tag" data-app="notebook">Notebook</span>Let the dean review it</p></div>
-            <div class="hyp-row own-row--optional" data-anim="rise" style="--d:0.76s"><p><span class="tag" data-app="agent">Agent</span>Save the dean for the team<span class="opt">Optional</span></p></div>
+            <div class="hyp-row own-row--optional" data-anim="rise" style="--d:0.76s"><p><span class="tag" data-app="agent">Agent</span>Save the dean for the team<span class="opt">On your own</span></p></div>
           </div>
         </div>
         <div class="own-use s3" data-anim="fade" style="--d:1s;grid-row:3"></div>
@@ -1641,7 +1650,7 @@ body.is-room .live .live-room { display: block; }
           <div>
             <div class="hyp-row" data-anim="rise" style="--d:0.82s"><p><span class="tag" data-app="pages">Pages</span>Edit the draft together</p></div>
             <div class="hyp-row" data-anim="rise" style="--d:0.88s"><p><span class="tag" data-app="chat">Chat</span>Draft modules, a quiz, images</p></div>
-            <div class="hyp-row own-row--optional" data-anim="rise" style="--d:0.94s"><p><span class="tag" data-app="automations">Automations</span>Check competitors every Monday<span class="opt">Optional</span></p></div>
+            <div class="hyp-row own-row--optional" data-anim="rise" style="--d:0.94s"><p><span class="tag" data-app="automations">Automations</span>Check competitors every Monday<span class="opt">On your own</span></p></div>
           </div>
         </div>
         <div class="own-use s4" data-anim="fade" style="--d:1s;grid-row:4"></div>
