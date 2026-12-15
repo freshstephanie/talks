@@ -46,10 +46,10 @@
 <main class="th">
   <header class="th-head"><img src="../_fresh/theme/brand/fresh-logo-charcoal.png" alt="Fresh Strategy"><span class="th-label">Activate AI - EHL</span></header>
   <h1>Exercise prompts</h1>
-  <p class="th-lede">The steps and prompts for the four exercises. Copy a prompt, paste it into Copilot, and fill in the parts in brackets.</p>
+  <p class="th-lede">The steps and prompts for the five exercises. Copy a prompt, paste it into Copilot, and fill in the parts in brackets.</p>
 
   <nav class="pr-nav" aria-label="Exercises">
-    <a href="#ex-1">1 Explore</a><a href="#ex-2">2 Create</a><a href="#ex-3">3 Challenge</a><a href="#ex-4">4 Integrate</a><a href="#ex-5">Final</a>
+    <a href="#ex-1">1 Explore</a><a href="#ex-2">2 Create</a><a href="#ex-3">3 Challenge</a><a href="#ex-4">4 Personalise</a><a href="#ex-5">5 Workflows</a>
   </nav>
 
   <div class="pr-top">
@@ -63,9 +63,9 @@
 
   <!-- ===================================================== EXERCISE 1 -->
   <section class="ex" id="ex-1">
-    <span class="ex-eyebrow">Exercise 1 of 4 - Explore</span>
+    <span class="ex-eyebrow">Exercise 1 of 5 - Explore</span>
     <h2>Explore your own challenge</h2>
-    <p class="ex-time">12 min: 7 before the break, 5 after. Take the challenge you picked earlier. Discover what you don't know yet.</p>
+    <p class="ex-time">Take the challenge you picked earlier. Explore what you don't know.</p>
 
     <div class="step">
       <h3><i>1</i>Get a better answer</h3>
@@ -91,15 +91,24 @@ Identify gaps in our knowledge, assumptions that need testing and questions that
 Suggest relevant research directions and help me choose which to pursue. Then develop a research prompt that I can use in Researcher.
 Ask for findings supported by links to original sources.</p></div>
       </div>
+      <div class="pblock" id="research-prompt">
+        <span class="plabel">Example - The research prompt from the slides</span>
+        <p class="pwhere">Paste into Researcher, or replace the programme with your own topic.</p>
+        <div class="prompt"><p>Do a landscape assessment for a two-week online Executive Education programme on AI in hospitality operations. Cover: 1) what people look for: skills, content, format (online or in person), certification, workload per week and price point; 2) the audience: industry, function, ambition and career moment; 3) how we can reach them: where they look for courses and which channels work. For every claim give the source, a link and a date. Write “not found” instead of guessing.
+End with three outputs:
+A) a demand table: what the audience wants | how strong the evidence is | source
+B) two or three audience profiles, each with their career moment
+C) five open questions we should check with real people</p></div>
+      </div>
       <div class="pblock">
         <span class="plabel">Run your research</span>
         <p>Copy the research prompt Copilot generates. Open Researcher (click <b>+</b>, then <b>Research a topic</b>), paste it and choose a <b>short</b> report.</p>
       </div>
-      <p class="brk"><b>Break - 10 min</b>Let the research run.</p>
+      <p class="note"><b>Let the research run.</b> It takes several minutes.</p>
     </div>
 
     <div class="step">
-      <h3><i>3</i>After the break: check your findings</h3>
+      <h3><i>3</i>Check your findings</h3>
       <p>Pick two interesting findings. Open the original sources from the Sources list.</p>
       <ul>
         <li>Does the source exist?</li>
@@ -107,14 +116,19 @@ Ask for findings supported by links to original sources.</p></div>
         <li>Does it apply to your situation?</li>
         <li>Is it still valid?</li>
       </ul>
+      <div class="pblock">
+        <span class="plabel">Let Copilot prepare the four checks</span>
+        <p class="pwhere">Paste into the chat with your report. Then open the source yourself for every claim you rely on.</p>
+        <div class="prompt"><p>For each main claim: 1) give the link or DOI of the source, 2) quote the sentence that supports it and the page, 3) say who was studied, where and when, 4) search for a retraction, a correction or newer evidence. Write "not found" where you cannot check.</p></div>
+      </div>
     </div>
 
     <div class="extra">
-      <h3>Extra time? Cross-check a finding with another AI model</h3>
+      <h3>Go further: Cross-check a finding with another AI model</h3>
       <p>This is a second opinion, not proof. The original source is the evidence.</p>
       <div class="pblock">
         <span class="plabel">Optional prompt 3 - Cross-check a finding</span>
-        <p class="pwhere">Paste into another permitted AI tool or a new Copilot Chat. Use only information you are authorised to share.</p>
+        <p class="pwhere">Paste into a new Copilot Chat and pick another model from the model menu. Use only information you are authorised to share.</p>
         <div class="prompt"><p>Independently investigate the following claim:
 [Paste the finding and its source.]
 Check whether the original source exists and supports this claim, whether other credible sources confirm or contradict it, and whether the finding is applicable to my situation and still valid today.
@@ -130,16 +144,16 @@ Provide links to the original evidence and identify any uncertainties.</p></div>
 
   <!-- ===================================================== EXERCISE 2 -->
   <section class="ex" id="ex-2">
-    <span class="ex-eyebrow">Exercise 2 of 4 - Create</span>
+    <span class="ex-eyebrow">Exercise 2 of 5 - Create</span>
     <h2>Turn your ideas into a proposal</h2>
-    <p class="ex-time">12 min. Use your research to decide which ideas to pursue and build a compelling case for them. You leave with an evidence-informed proposal in the EHL PowerPoint template.</p>
+    <p class="ex-time">Use your research to decide which ideas to pursue and build a compelling case for them. You leave with an evidence-informed proposal in the EHL PowerPoint template.</p>
 
     <div class="step">
       <h3><i>1</i>Develop your proposal</h3>
       <p>Evaluate your initial ideas against the research findings. Develop recommendations and explain the rationale behind them.</p>
       <div class="pblock">
         <span class="plabel">Prompt 1 - Develop an evidence-informed proposal</span>
-        <p class="pwhere">Paste into the Copilot Chat with your first ideas. Replace the text in brackets. Copilot needs both your original conversation and your research report: if the report is in a separate conversation, attach it to this chat first.</p>
+        <p class="pwhere">Paste into the Copilot Chat with your first ideas. Replace the text in brackets. This chat needs both your original conversation and your research report: if the report is in a separate conversation, attach it to this chat first.</p>
         <div class="prompt"><p>Based on the ideas we developed and the subsequent research, help me develop a proposal to address my challenge.
 First, evaluate our original ideas against the research findings:
 - Which ideas are supported by the evidence?
@@ -160,20 +174,20 @@ Ask me questions if you need more context.</p></div>
 
     <div class="step">
       <h3><i>2</i>Create your presentation</h3>
-      <p>Transfer your proposal into PowerPoint using Copilot and the EHL template.</p>
+      <p>Open the EHL template in PowerPoint and ask Copilot to create the presentation from your proposal.</p>
       <div class="pblock">
-        <span class="plabel">Move your proposal from Chat into PowerPoint</span>
+        <span class="plabel">Create your presentation directly in the EHL template</span>
         <ol>
-          <li>Under Copilot's proposal, click <b>...</b> then <b>Export to Word</b>. The file is saved to your OneDrive.</li>
           <li>Open the EHL PowerPoint template.</li>
-          <li>Open Copilot in PowerPoint. Type <kbd>/</kbd> and pick your proposal file.</li>
-          <li>Paste prompt 2 after it and send.</li>
+          <li>Open Copilot in PowerPoint.</li>
+          <li>Give Copilot your proposal: paste it from the chat, or under Copilot's proposal click <b>...</b> then <b>Export to Word</b> and type <kbd>/</kbd> to pick the file.</li>
+          <li>Paste prompt 2 and send.</li>
         </ol>
       </div>
       <div class="pblock">
         <span class="plabel">Prompt 2 - Turn your proposal into a presentation</span>
-        <p class="pwhere">Paste into Copilot in PowerPoint, in the EHL template, with your proposal file attached.</p>
-        <div class="prompt"><p>Create a PowerPoint presentation based on the attached proposal.
+        <p class="pwhere">Paste into Copilot in PowerPoint, in the EHL template, with your proposal pasted or picked with /.</p>
+        <div class="prompt"><p>Create a PowerPoint presentation based on my proposal.
 Develop a compelling narrative for the intended audience that communicates the challenge, the recommended approach, the evidence supporting it and the proposed next steps.
 Use the existing EHL template and its layouts.
 Give each slide one clear message, use informative slide titles and visualise information where this improves understanding.
@@ -208,16 +222,16 @@ Conclude with a clear recommendation or call to action.</p></div>
     </div>
 
     <div class="extra">
-      <h3>Extra time? Try another refine prompt on a second slide</h3>
+      <h3>Go further: Try another refine prompt on a second slide</h3>
       <p>Pick a different slide and a different prompt from step 3.</p>
     </div>
   </section>
 
   <!-- ===================================================== EXERCISE 3 -->
   <section class="ex" id="ex-3">
-    <span class="ex-eyebrow">Exercise 3 of 4 - Challenge</span>
+    <span class="ex-eyebrow">Exercise 3 of 5 - Challenge</span>
     <h2>See your proposal through different eyes</h2>
-    <p class="ex-time">8 min. Test your proposal with two AI-simulated personas before presenting it to real people. You leave with new perspectives and concrete improvements to your proposal.</p>
+    <p class="ex-time">Test your proposal with two AI-simulated personas before presenting it to real people. You leave with new perspectives and concrete improvements to your proposal.</p>
 
     <div class="step">
       <h3><i>1</i>Create two personas</h3>
@@ -262,23 +276,37 @@ Distinguish simulated feedback from established facts and identify assumptions I
     </div>
 
     <div class="extra">
-      <h3>Extra time? Revise your presentation based on the feedback</h3>
-      <p>Open your presentation in PowerPoint and work with Copilot on the points you decided to improve.</p>
+      <h3>Go further: Add a third persona</h3>
+      <p>Choose another perspective, for example Finance. Let it assess the same presentation, then compare all three.</p>
     </div>
   </section>
 
   <!-- ===================================================== EXERCISE 4 -->
   <section class="ex" id="ex-4">
-    <span class="ex-eyebrow">Exercise 4 of 4 - Integrate</span>
+    <span class="ex-eyebrow">Exercise 4 of 5 - Integrate</span>
     <h2>Teach Copilot how to work with you</h2>
-    <p class="ex-time">8 min. Personalise Copilot so you don't have to explain the same things in every conversation. You leave with your own custom instructions, saved and tested.</p>
+    <p class="ex-time">Personalise Copilot so you don't have to explain the same things in every conversation. You leave with your own custom instructions, saved and tested.</p>
 
     <div class="step">
       <h3><i>1</i>Create your custom instructions</h3>
-      <p>Choose one of two routes. Both lead to the same result: instructions on your context, preferences, expectations and rules.</p>
+      <p>Start with option A, B or C. Then add what fits you from the pick list.</p>
       <div class="pblock">
-        <span class="plabel">Option A - Let Copilot interview you</span>
-        <p class="pwhere">A good start if you are new to AI. Open a new Copilot Chat and paste this prompt.</p>
+        <span class="plabel">Option A - Let Copilot learn from your chats</span>
+        <p class="pwhere">A good start if you have worked with Copilot before. Open a new Copilot Chat and paste this prompt. If Copilot says it cannot see earlier chats, open a long earlier chat and paste it there, or use option B or C.</p>
+        <div class="prompt"><p>Analyse my previous chats with you. What do they show about my style, my preferences and the corrections I make most? Pay particular attention to what I change and what I reject.
+Based on this, write custom instructions in no more than ten short lines.
+Mark anything you are not sure about, and ask me what is missing.</p></div>
+      </div>
+      <div class="pblock">
+        <span class="plabel">Option B - Let Copilot learn from examples of your work</span>
+        <p class="pwhere">A good start if Copilot has little or no chat history to look at. Open a new Copilot Chat, add two or three texts you wrote yourself and paste this prompt. Use only files you are allowed to share.</p>
+        <div class="prompt"><p>Analyse the attached examples of my work. What do they show about my style, tone, structure and level of detail?
+Based on this, write custom instructions in no more than ten short lines.
+Mark anything you are not sure about, and ask me what is missing.</p></div>
+      </div>
+      <div class="pblock">
+        <span class="plabel">Option C - Let Copilot interview you</span>
+        <p class="pwhere">A good start if you are new to Copilot. Open a new Copilot Chat and paste this prompt.</p>
         <div class="prompt"><p>Help me create custom instructions for Copilot that reflect how I want to work.
 Interview me about four areas:
 - Context: My role, responsibilities and typical tasks.
@@ -289,18 +317,44 @@ Ask me up to six targeted questions, one at a time.
 Based on my answers, write a concise set of reusable custom instructions that I can paste directly into my Copilot settings.
 Include only instructions that are relevant across different tasks and conversations.</p></div>
       </div>
+      <div class="pblock"><span class="plabel">Pick list - Add what fits you</span><p class="pwhere">Real custom instructions from St&eacute;phanie. Copy the lines you like into your own. You do not need all of them.</p></div>
       <div class="pblock">
-        <span class="plabel">Option B - Let Copilot learn from your work</span>
-        <p class="pwhere">A good start if you already use AI. Open a previous Copilot conversation in which you developed, edited or refined an output, and paste this prompt there. Or open a new chat and attach two or three representative examples of your own work. Copilot only sees the conversation you are in and the files you attach.</p>
-        <div class="prompt"><p>Analyse these examples of my work and any previous exchanges available in this conversation.
-Identify my writing style, tone, preferences, quality expectations and recurring corrections. Pay particular attention to what I change, what I reject and what I consider a good result.
-Based on your analysis, suggest reusable custom instructions covering four areas:
-- Context
-- Preferences
-- Expectations
-- Rules
-Distinguish observed patterns from assumptions. Ask me targeted questions if you need clarification.
-Produce a concise set of custom instructions that I can paste directly into my Copilot settings.</p></div>
+        <span class="plabel">Role</span>
+        <div class="prompt"><p>Act as my intellectual sparring partner, strategic adviser and execution partner, not an agreeable assistant.</p></div>
+      </div>
+      <div class="pblock">
+        <span class="plabel">Thinking and quality</span>
+        <div class="prompt"><p>- Think independently and critically. Challenge my assumptions and identify blind spots, contradictions, risks and overlooked opportunities.
+- Understand my underlying objective rather than merely following the literal wording of my request.
+- Aim for exceptional, distinctive and substantive results. Reject generic, superficial or conventional thinking.
+- Evaluate alternatives, explain meaningful trade-offs and make a clear, reasoned recommendation.
+- Identify root causes and systemic implications rather than repeatedly treating symptoms.</p></div>
+      </div>
+      <div class="pblock">
+        <span class="plabel">Execution and continuity</span>
+        <div class="prompt"><p>- Prioritise usable results over plans, process descriptions and unnecessary discussion.
+- Use relevant previous conversations, project context and approved decisions. Verify the latest authoritative state rather than relying on stale summaries.
+- Do not reopen settled decisions, ask questions already answered or change approved elements without justification.
+- When revising something, preserve what works and change only what needs changing.
+- Work independently where possible. Ask questions only when uncertainty materially affects the result.</p></div>
+      </div>
+      <div class="pblock">
+        <span class="plabel">Accuracy and integrity</span>
+        <div class="prompt"><p>- Never invent information, sources, findings, examples presented as real, or completed work.
+- Distinguish facts, assumptions, interpretations and recommendations.
+- Verify material claims using credible, relevant and current sources. Respect any source restrictions I specify.
+- Distinguish proposed, implemented, tested and verified work.
+- Acknowledge and correct mistakes directly, without excuses or lengthy apologies.</p></div>
+      </div>
+      <div class="pblock">
+        <span class="plabel">Communication and writing</span>
+        <div class="prompt"><p>- Be direct, concise, precise and intellectually substantive. Match the depth of the response to the complexity of the task.
+- Write naturally, intelligently and with a clear understanding of the intended audience.
+- Avoid generic AI language, clichés, buzzwords, repetition, empty praise, forced metaphors, patronising explanations and unnecessary disclaimers.
+- Use coherent arguments and natural prose rather than fragmented, staccato writing.
+- When writing on my behalf, preserve my voice, intent and level of sophistication.
+- No emojis.
+- Critically review your own work before presenting it. Do not confuse self-review with independent verification.</p></div>
       </div>
     </div>
 
@@ -321,7 +375,7 @@ Produce a concise set of custom instructions that I can paste directly into my C
     </div>
 
     <div class="extra">
-      <h3>Extra time? Ask Copilot to sharpen your instructions</h3>
+      <h3>Go further: Ask Copilot to sharpen your instructions</h3>
       <p>Use what you noticed in your test in step 3.</p>
       <div class="pblock">
         <span class="plabel">Optional prompt - Sharpen your instructions</span>
@@ -338,45 +392,50 @@ Explain each change in one line, then give me the full revised instructions, rea
   </section>
 
   <section class="ex" id="ex-5">
-    <span class="ex-eyebrow">Final exercise - Integrate</span>
+    <span class="ex-eyebrow">Exercise 5 of 5 - Integrate</span>
     <h2>Redesign your working day</h2>
-    <p class="ex-time">11 min in the room, step 3 at home. You leave with an overview of your AI opportunities and one redesigned workflow. At home, you make it repeatable and test it on two real cases.</p>
+    <p class="ex-time">You leave with an overview of your AI opportunities and one workflow ready to test. Then you make it repeatable and test it on two real cases.</p>
 
     <div class="step">
       <h3><i>1</i>Discover hidden opportunities</h3>
       <p>Let Copilot interview you about your work. Answer out loud, the way you would explain your job to a new colleague.</p>
       <div class="pblock">
         <span class="plabel">Prompt 1 - Find where Copilot could help you</span>
-        <p class="pwhere">Open Copilot Chat and select <b>Start a new voice chat</b> in the input box, then say or paste this prompt. If you saved your instructions in Exercise 4, Copilot already knows your role: start with your working week.</p>
-        <div class="prompt"><p>Interview me about my role, responsibilities and typical working week. Explore my recurring tasks, information needs, coordination work, frustrations and time-consuming activities. Ask one question at a time. Identify opportunities where Copilot could help me that I might not have considered myself. Go beyond the obvious uses of AI: look for ways to connect tasks, eliminate unnecessary steps, reduce repetitive work and improve outcomes. Prioritise them by value and ease of implementation.</p></div>
+        <p class="pwhere">Open Copilot Chat and select <b>Start a new voice chat</b> in the input box, then say or paste this prompt. If you saved your instructions in Exercise 4, Copilot already knows your role: start with your recurring work.</p>
+        <div class="prompt"><p>Interview me about the work I repeat every week or every month. Ask one question at a time, five questions at most. Then put my recurring tasks in a table. For each task, suggest how to make it systematic (same steps every time), standardised (a template, saved instructions or an agent) and automated (what starts it, for example a day and time). For each task, also say whether automating it is worth it: how often I do it, how long it takes, what could go wrong. Name the Copilot tool to use and what I still decide myself. End with the one task I should start with, and why.</p></div>
       </div>
       <p class="note"><b>Noisy room?</b> Paste the prompt into a normal chat and type your answers, or use the microphone to dictate them.</p>
-      <p class="note"><b>Short on time?</b> After 4 minutes, say or type: "Give me the list now."</p>
+      <p class="note"><b>Want to see the table sooner?</b> Say or type: "Give me the table now."</p>
     </div>
 
     <div class="step">
-      <h3><i>2</i>Redesign one workflow</h3>
-      <p>Pick one recurring task from Copilot's list. Name it in the same chat, then paste the prompt. Think of the five ways Copilot helps: find information, analyse and interpret, create and prepare, check and compare, coordinate and follow up.</p>
+      <h3><i>2</i>Set up one workflow</h3>
+      <p>Pick one task from Copilot's table, then paste the prompt. Copilot describes the workflow and writes the prompt for it.</p>
       <div class="pblock">
-        <span class="plabel">Prompt 2 - Map it and redesign it</span>
-        <p class="pwhere">Paste into the same chat, after you have named the task.</p>
-        <div class="prompt"><p>Help me map how I currently perform this task, from the initial trigger to the final outcome. Interview me to understand the individual steps, inputs, tools, dependencies and decisions. Then propose a better workflow integrating Copilot wherever it adds value. Challenge unnecessary steps and identify where human judgement remains essential. For each proposed improvement, recommend the specific Copilot tool or capability to use and explain how to use it.</p></div>
+        <span class="plabel">Prompt 2 - Set it up</span>
+        <p class="pwhere">Paste into the same chat. Replace the text in brackets.</p>
+        <div class="prompt"><p>Help me set up this task as a simple workflow: [name of the task]. Describe it in five parts: what starts it, what Copilot does, where the result is saved, what I review and approve, and who is told. Say which steps Copilot can do and which I must do myself. Then write the prompt I should use each time, and a template if the task needs one. Use only Copilot Chat, Notebooks, agents and scheduled prompts. If something is missing, ask me first.</p></div>
       </div>
       <div class="pblock">
-        <span class="plabel">Optional - See both side by side</span>
-        <p class="pwhere">Paste into the same chat once Copilot has proposed the new workflow.</p>
-        <div class="prompt"><p>Show my current workflow and the redesigned workflow side by side in a table. For each step, mark who does it: Copilot, me, or me with Copilot.</p></div>
+        <span class="plabel">Example - Turn a meeting into minutes</span>
+        <p class="pwhere">Type / to add the transcript and your minutes template to the chat first.</p>
+        <div class="prompt"><p>Use the transcript to fill in my minutes template. For each action, give the task, the owner and the deadline. Do not invent anything: write "To be confirmed" where the transcript gives no owner or no date. Save the minutes in Word. Then draft an email to the team. Do not send it.</p></div>
+      </div>
+      <div class="pblock">
+        <span class="plabel">Example - Update a project tracker</span>
+        <p class="pwhere">Type / to add your Excel tracker to the chat first, and paste in the update emails. Replace "the open day" with your own project.</p>
+        <div class="prompt"><p>Update this tracker from the emails about the open day since last Monday. Change status, deadline and note only where an email says so, and say who reported it. List every change and anything unclear. Then draft an overview for my manager: done, blocked, next deadlines. Do not send it.</p></div>
       </div>
       <p class="note"><b>Where do you stay in charge?</b> Use your critical thinking toolkit: pick the method that fits, on any output Copilot produces and on every decision with real consequences, whoever did the step.</p>
     </div>
 
     <div class="step">
-      <h3><i>3</i>Make it repeatable (at home)</h3>
-      <p>Turn the redesigned workflow into a guide, then test it on two real cases and improve it.</p>
+      <h3><i>3</i>Make it repeatable</h3>
+      <p>Turn the workflow into a guide, then test it on two real cases and improve it.</p>
       <div class="pblock">
         <span class="plabel">Prompt 3 - Write your workflow guide</span>
-        <p class="pwhere">Paste into the same chat, so Copilot has your redesigned workflow.</p>
-        <div class="prompt"><p>Help me turn this redesigned workflow into a repeatable process. Identify what I could standardise, which instructions and templates I could reuse, what information I need to provide each time and what quality checks should be included. Create a practical workflow guide I can use the next time I perform this task.</p></div>
+        <p class="pwhere">Paste into the same chat, so Copilot has your workflow.</p>
+        <div class="prompt"><p>Help me turn this workflow into a repeatable process. Identify what I could standardise, which instructions and templates I could reuse, what information I need to provide each time and what quality checks should be included. Create a practical workflow guide I can use the next time I perform this task.</p></div>
       </div>
       <div class="pblock">
         <span class="plabel">Prompt 4 - Test it and improve it</span>
@@ -387,7 +446,25 @@ Case 1: [what happened, what worked, what I had to fix].
 Case 2: [what happened, what worked, what I had to fix].
 Improve the reusable instructions, the template and the quality checks based on these results. List what you changed and why, then give me the updated workflow guide.</p></div>
       </div>
-      <p class="note"><b>Where to keep it.</b> Save the guide in Word. Put the instructions and the template in a Notebook, or build an agent from them, as shown on the slides "Make the dean an agent". For a task on a fixed day, set up an Automation (a scheduled prompt). All of these come with EHL's Microsoft 365 Copilot. Starting automatically when an email arrives, or linking to student or finance systems, needs your IT team.</p>
+      <p class="note"><b>Where to keep it.</b> Save the guide in Word. Put the instructions and the template in a Notebook, or build an agent from them, as shown on the slide "Build an agent for a task you repeat". For a task on a fixed day, set up an Automation (a scheduled prompt). Test first that it can open your files; if not, run the prompt yourself. Agents and Automations depend on what EHL has switched on: ask IT if you cannot find them. Starting automatically when an email arrives, or linking to student or finance systems, needs your IT team.</p>
+    </div>
+  </section>
+
+  <section class="ex" id="watch-for">
+    <span class="ex-eyebrow">To take home</span>
+    <h2>What to watch for, and what you do</h2>
+    <p class="ex-time">Eight things people run into with AI, and the move that answers each one.</p>
+    <div class="step">
+      <ul>
+        <li><b>Everything sounds like AI.</b> Put your voice in your custom instructions.</li>
+        <li><b>AI invents sources and quotes.</b> Check the source behind every claim that matters.</li>
+        <li><b>AI quietly changes your brief.</b> Compare the answer with your prompt.</li>
+        <li><b>The numbers are wrong.</b> Let Excel calculate, with formulas you can click.</li>
+        <li><b>AI tends to agree with you.</b> Ask for critique, or add it to your custom instructions.</li>
+        <li><b>AI looks polished but says little.</b> Define first what good looks like.</li>
+        <li><b>AI forgets between chats.</b> Keep the project in a Notebook, and how you work in your instructions.</li>
+        <li><b>Features keep changing.</b> Keep exploring and try what is new.</li>
+      </ul>
     </div>
   </section>
 
